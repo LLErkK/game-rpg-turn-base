@@ -1,0 +1,71 @@
+{
+  "name": "Starting Town",
+  "width": 20,
+  "height": 15,
+  "tileSize": 32,
+  "spawn_x": 1,
+  "spawn_y": 1,
+  "tiles": [
+    [4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],
+    [4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4],
+    [4,0,0,0,3,0,0,0,0,0,0,0,0,3,0,0,0,0,0,4],
+    [4,0,0,0,0,0,0,2,2,2,2,2,0,0,0,0,0,0,0,4],
+    [4,0,0,0,0,0,0,2,0,0,0,2,0,0,1,1,1,0,0,4],
+    [4,0,3,0,0,0,0,2,0,0,0,2,0,0,1,1,1,0,0,4],
+    [4,0,0,0,0,0,0,2,0,0,0,2,0,0,1,1,1,0,0,4],
+    [4,0,0,0,0,0,0,2,0,0,0,2,0,0,0,0,0,0,0,4],
+    [4,0,0,0,0,0,0,2,2,2,2,2,0,0,0,0,0,0,0,4],
+    [4,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,4],
+    [4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4],
+    [4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4],
+    [4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4],
+    [4,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,4],
+    [4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4]
+  ],
+  "collision": [
+    [true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true],
+    [true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true],
+    [true,false,false,false,true,false,false,false,false,false,false,false,false,true,false,false,false,false,false,true],
+    [true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true],
+    [true,false,false,false,false,false,false,false,false,false,false,false,false,false,true,true,true,false,false,true],
+    [true,false,true,false,false,false,false,false,false,false,false,false,false,false,true,true,true,false,false,true],
+    [true,false,false,false,false,false,false,false,false,false,false,false,false,false,true,true,true,false,false,true],
+    [true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true],
+    [true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true],
+    [true,false,false,false,true,false,false,false,false,false,false,false,false,false,true,false,false,false,false,true],
+    [true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true],
+    [true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true],
+    [true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true],
+    [true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true],
+    [true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true]
+  ],
+  "npcs": [
+    {
+      "id": "merchant_01",
+      "x": 9,
+      "y": 5,
+      "type": "merchant"
+    },
+    {
+      "id": "guard_01",
+      "x": 10,
+      "y": 13,
+      "type": "guard"
+    },
+    {
+      "id": "villager_01",
+      "x": 5,
+      "y": 10,
+      "type": "villager"
+    }
+  ],
+  "warps": [
+    {
+      "x": 10,
+      "y": 13,
+      "toMap": "world_map",
+      "toX": 25,
+      "toY": 30
+    }
+  ]
+}
